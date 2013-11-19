@@ -15,6 +15,6 @@ Any media should be stored in subdirectories, e.g.:
 * /moodledata/repository/revealjscontent/aaaaaa/[yournamespace]/[presentation_name]/animation/myanimation.svg
 
 Links to media files in the presentation.html file should be:
-* aaaaa/[yournamespace]/[presentation_name]/img/myimage.jpg
+* src="aaaaa/[yournamespace]/[presentation_name]/img/myimage.jpg"
 The "aaaaa/" part will automatically be replaced by the correct URL to the media file when the presentation is played, e.g.:
 * http://yourmoodle/mod/revealjs/content.php/aaaaa/[yournamespace]/[presentation_name]/img/myimage.jpg
