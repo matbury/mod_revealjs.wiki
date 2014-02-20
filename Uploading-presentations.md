@@ -3,7 +3,7 @@ Presentations should be uploaded to the Moodle File System repository.
 It is not necessary to enable the File System repository in Moodle admin.
 
 The default directory structure is as follows:
-* /moodledata/repository/revealjs/_revealjs_/
+* `/moodledata/repository/revealjs/_revealjs_/`
 
 The directory structure of presentations should be:
 * /moodledata/repository/revealjs/_revealjs_/[yournamespace]/[presentation_name]/presentation.html
