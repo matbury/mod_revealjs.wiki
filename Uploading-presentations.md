@@ -21,8 +21,9 @@ Any media should be stored in subdirectories, e.g.:
 Links to media files in the presentation.html file should be:
 * `src="_revealjs_/[yournamespace]/[presentation_name]/img/myimage.jpg"`
 
-The `_revealjs_/` part will automatically be replaced by the correct URL to the media file when the presentation is played, e.g.:
-* `http://yourmoodle/mod/revealjs/content.php/_revealjs_/[yournamespace]/[presentation_name]/img/myimage.jpg`
+The `_revealjs_/` part will automatically be replaced by the correct URL to the media file when the presentation is played.
+
+E.g. `http://yourmoodle/mod/revealjs/content.php/_revealjs_/[yournamespace]/[presentation_name]/img/myimage.jpg`
 
 It is recommended that you use a localhost installation of Moodle on your computer to author, develop, test, and view presentations. Moodle installer packages are available at:
 * Windows & OS X: https://download.moodle.org/releases/latest/
