@@ -23,7 +23,7 @@ Links to media files in the presentation.html file should be:
 
 The `_revealjs_/` part will automatically be replaced by the correct URL to the media file when the presentation is played.
 
-E.g. `http://yourmoodle/mod/revealjs/content.php/_revealjs_/[yournamespace]/[presentation_name]/img/myimage.jpg`
+E.g. `http://yourmoodle/mod/revealjs/content.php/_revealjs_/johnsmith/quantum_entanglement_simplified/img/myimage.jpg`
 
 It is recommended that you use a localhost installation of Moodle on your computer to author, develop, test, and view presentations. Moodle installer packages are available at:
 * Windows & OS X: https://download.moodle.org/releases/latest/
