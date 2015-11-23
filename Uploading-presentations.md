@@ -9,6 +9,7 @@ The default directory structure is as follows:
 
 The directory structure of presentations should be:
 * `/moodledata/repository/revealjs/_revealjs_/[yournamespace]/[presentation_name]/presentation.html`
+
 E.g. `/moodledata/repository/revealjs/_revealjs_/johnsmith/quantum_entanglement_simplified/presentation.html`
 
 Any media should be stored in subdirectories, e.g.:
